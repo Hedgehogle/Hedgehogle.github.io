@@ -33,6 +33,15 @@ body{
     }
 }
 
+@keyframes photoShadow{
+    0%{
+    }
+    100%{
+    box-shadow: 0px 0px 50px black;
+    transform: scale(1.05, 1.05);
+    }
+}
+
 #navbarSpacer{
     font-weight: 800;
     font-size: 5rem;
@@ -117,7 +126,7 @@ body{
     position: absolute;
     width: 25%;
     height: 100%;
-    background-image: url(Photos/Nature/IMG_9596.JPG);
+    background-image: url(Photos/Friends/IMG_3333.JPG);
     background-repeat: no-repeat;
     background-size: cover;
     animation-name:carousel;
@@ -216,17 +225,66 @@ a:hover{
 }
 
 #contactParent{
-    width:100vw;
-    height:500px;
+    width:100%;
+    height:auto;
+    margin-bottom: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+#contactInfo{
+    width: 90%;
+    height: auto;
+    text-align: center;
+}
+
+#contactLink{
+    color:rgb(17, 17, 17);
+    font-weight: 450;
+    font-size: 1.3rem;
+}
+
+.priceText{
+    font-weight: 450;
+    font-size: 1.3rem;
+}
+
+#email{
+    font-weight: 450;
+    font-size: 1.3rem;
+    color:rgb(17, 17, 17);
+}
+
+.aboutParent{
+    width:100%;
+    height:auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.aboutText{
+    width: 50%;
+    height: auto;
+    text-align: center;
+    font-weight: 450;
+    font-size: 1.3rem;
+}
+
+#bottomAbout{
+    margin-bottom: 100px;
 }
 
 .photoHolder{
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    width:78%;
+    width:80%;
     height:auto;
     margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
     align-items: flex-start;
     gap:2rem;
     padding-top: 35px;
@@ -252,10 +310,21 @@ a:hover{
     height: 400px;
 }
 
-#isaiahPhoto{
+.isaiahPhoto{
     width: 484px;
     height: 400px;
 }
+
+.chadPhoto{
+    width: 450px;
+    height: 800px;
+}
+
+img:hover{
+    animation-name: photoShadow;
+    animation-duration: .5s;
+    animation-fill-mode: forwards;
+    }
 
 #parent{
     display: flex;
@@ -290,24 +359,6 @@ a:hover{
 .caption{
     text-align: center;
     color:rgb(17, 17, 17)
-}
-
-#bottomBox{
-    background-color: rgba(34, 87, 122, 1);
-    width: auto;
-    height: 200px;
-    transform: translate(0px,2rem);
-}
-#bottomBoxContent{
-    width: 100%;
-    height: 100%;
-    display:flex;
-    flex-direction: row;
-}
-
-.bottomText{
-    color:rgb(17, 17, 17);
-    font-weight: 400;
 }
 
 /*
